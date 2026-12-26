@@ -74,6 +74,7 @@ fun KeepDataApp(viewModel: KeepDataViewModel) {
             else -> 32.dp
         }
         val appName = stringResource(R.string.app_name)
+        val listPaneWidth = (maxWidth * 0.38f).coerceIn(360.dp, 420.dp)
         val showBack = !wideLayout && selectedApp != null
 
         if (!wideLayout && selectedApp != null) {
@@ -105,7 +106,7 @@ fun KeepDataApp(viewModel: KeepDataViewModel) {
                 ) {
                     Surface(
                         modifier = Modifier
-                            .width((maxWidth * 0.38f).coerceIn(360.dp, 420.dp))
+                            .width(listPaneWidth)
                             .fillMaxHeight(),
                         color = MaterialTheme.colorScheme.surfaceContainerLow
                     ) {
